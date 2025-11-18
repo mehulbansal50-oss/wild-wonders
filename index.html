@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wild Wonders Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🐾 Wild Wonders Management System</h1>
+
+<div class="container">
+
+    <h2>Animal Management</h2>
+    <input type="text" id="animalName" placeholder="Animal Name">
+    <input type="text" id="species" placeholder="Species">
+    <input type="text" id="feedingTime" placeholder="Feeding Time">
+    <button onclick="addAnimal()">Add Animal</button>
+
+    <h3>Animal List</h3>
+    <table id="animalTable">
+        <tr>
+            <th>Name</th>
+            <th>Species</th>
+            <th>Feeding Time</th>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h2>Ticket Booking</h2>
+    <input type="text" id="visitorName" placeholder="Visitor Name">
+    <input type="number" id="ticketCount" placeholder="No. of Tickets">
+    <button onclick="bookTicket()">Book Ticket</button>
+
+    <h3>Ticket Records</h3>
+    <table id="ticketTable">
+        <tr>
+            <th>Visitor</th>
+            <th>Tickets</th>
+        </tr>
+    </table>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
